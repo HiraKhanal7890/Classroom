@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .login-box {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .login-box button {
+      width: 100%;
+      padding: 10px;
+      background-color:blue;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .login-box button:hover {
+      background-color: #45a049;
+    } 
+    .login-box h3 {
+      text-align: center;
+      color:blue;
+      margin-bottom: 20px;
+    }
+    . login-box line {
+border:none;
+margin:20px;
+width:100px;
+    }
+    .login-box h4 {
+      text-align: center;
+      color: blue;
+    }
+  </style>
+</head>
+<body>
+
+<div class="login-box">
+  <h2>Login</h2>
+  <input type="text" id="email or phone number" placeholder="email or phone number" required />
+  <input type="password" id="password" placeholder="Password" required />
+  <button onclick="login()">Sign In</button>
+  <h3>forgot password?</h3>
+  <div class="message" id="message"></div>
+  <hr class="line">
+  <button>Create an account</button>
+</div>
+
+<script>
+  function login() {
+    const user = document.getElementById('email or phone number').value;
+    const pass = document.getElementById('password').value;
+    const message = document.getElementById('message');
+
+    // Dummy login check
+    if (user === "prashamsa77@gmail.com" && pass === "0987") {
+     /* message.style.color = "green";*/
+      alert("login successful!");
+     return true;
+     message.innerText = "forgot password?";
+      // Redirect or perform other actions here
+    } else {
+     /* message.style.color = "red";*/
+      alert("invalid your email or phone number or password");
+      return true;
+     /* message.innerText = "Invalid username or password.";*/
+    }
+  }
+</script>
+
+</body>
+</html>
